@@ -2,67 +2,80 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
-    <title>Elizabeth Lindsey</title>
+    <title>Final Project</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
-
     <link rel="stylesheet" href="../main.css">
-
   </head>
   <body>
+
+    <div class="container">
+
+      <!-- ROW 1: Navbar -->
       <div class="row">
         <header class="newheader">
-<ul class="nav">
-  <li class="nav-item">
-    <a class="nav-link" href="../index.html">Home</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" href="../about/index.html">About</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../work/index.html">Published Work</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../final project/index.html">Final Project</a>
-  </li>
-</ul>
-</header>
+          <ul class="nav">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="../about/index.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="../work/index.html">Published Work</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Final Project</a></li>
+          </ul>
+        </header>
       </div>
 
+      <!-- ROW 2: Headline and intro text -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <h1>Assignment 10: Headline Goes Here!</h1>
+          <p>This is my assignment 10 for my JNL class. This is the rough draft of the layout I have for my final project.</p>
+        </div>
+      </div>
 
-      <div class="row">
-
-        <div class="col">
-
-         
-          <br/>
-     
-         <p>
-           Coming soon ...
-         </p>
-
-         
-        
+      <!-- ROW 3: Layout image and text -->
+      <div class="row mt-4">
+        <div class="col-md-auto">
+          <img src="final-layout.jpeg" alt="My layout sketch for the screen you are looking at. In my final project, a visualization would go in place of this." class="img-fluid" style="max-width: 300px;">
         </div>
 
+        <div class="col-md">
+          <h3>What this shows</h3>
+          <p>This is where my story will go. I will have detailed paragraphs about how South carolina's democratic party won the 2026 senate election. To the lefy is a picture of a layout sketch for the screen you are looking at. In my final project, a visualization would go in place of this.</p>
+          <p>Add more paragraphs as needed.</p>
+        </div>
       </div>
 
-      <br/>
+      <!-- ROW 4: Two visualizations -->
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h3>Visualization 1</h3>
+          <iframe title="Knight Lab Juxtapose comparison slider" frameborder="0" class="juxtapose" width="100%" height="500" src="https://cdn.knightlab.com/libs/juxtapose/latest/embed/index.html?uid=a4d9ac48-f02b-11f1-ba1b-0e6f42328d7d"></iframe>
+        </div>
 
-  
-      <div class="container text-center">
-  
-        <div class="row">
+        <div class="col-md-6">
+          <h3>Visualization 2</h3>
+          <!-- file is in the folder above your page -->
+          <iframe title="Placeholder Visualization Here"
+        aria-label="Pie Chart"
+        id="datawrapper-chart-8Aw5S"
+        src="https://datawrapper.dwcdn.net/8Aw5S/1/"
+        scrolling="no"
+        frameborder="0"
+        style="width: 100%; height: 500px; border: none;"
+        data-external="1"></iframe>
+        </div>
+      </div>
 
-          <div class="col-sm">
+      <div class="row mt-5">
+        <div class="col-12">
+          <h2>Assignment 6: Visuals 2</h2>
+          <iframe title="2024 U.S. Presidential Race, South Carolina" aria-label="Choropleth map" id="datawrapper-chart-WwCms" src="https://datawrapper.dwcdn.net/WwCms/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="578" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+        </div>
+      </div>
 
-        
+    </div> <!-- end container -->
+
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js" integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3" crossorigin="anonymous"></script>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.min.js" integrity="sha384-IDwe1+LCz02ROU9k972gdyvl+AESN10+x7tBKgc9I5HFtuNz0wWnPclzo6p9vxnk" crossorigin="anonymous"></script>
-
   </body>
+</html>
